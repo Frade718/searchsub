@@ -34,27 +34,24 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaohe",
-      "server": "api.14887277.xyz",
+      "server": "nd2.efv.me",
       "server_port": 443,
-      "uuid": "aaae4a69-4dfa-0001-87e7-c65107bdca05",
+      "uuid": "5b8b7a66-9e15-473b-8c67-ac3fa7191808",
       "tls": {
         "enabled": true,
-        "server_name": "bioton-trade.ru",
+        "server_name": "nd2.efv.me",
         "insecure": false,
         "alpn": [
-          "http/1.1"
+          "h2"
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/session-ws",
-        "headers": {
-          "Host": "fade.api.14887277.xyz"
-        }
+        "type": "grpc",
+        "service_name": "media.60d44c201fc77d48.SessionGateway"
       }
     },
     {
