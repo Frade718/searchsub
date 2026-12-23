@@ -12,8 +12,21 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇨🇿 捷克 (Czech) 02 - xiaohe",
+      "server": "91.146.124.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 (Czech) 03 - xiaohe",
       "server": "189.74.118.19",
       "server_port": 443,
       "uuid": "7b874035-5cb5-4942-9998-5789ff17462e",
@@ -29,19 +42,6 @@
       "transport": {
         "type": "grpc",
         "service_name": "r7Kp4mN9tQ2v"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇨🇿 捷克 (Czech) 03 - xiaohe",
-      "server": "91.146.124.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
       }
     },
     {
