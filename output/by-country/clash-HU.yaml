@@ -5,16 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇺 匈牙利 (Hungary) 01 - xiaohe
-  server: 87.229.35.17
-  port: 1270
+  server: 172.67.69.152
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 506e4a91-1d05-5683-b84c-2113f673cb19
   tls: true
-  servername: xmfhlpy.com
+  servername: vltj.qzz.io
   skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /id-pusatfp=chrome
+    headers:
+      Host: vltj.qzz.io
 - name: 🇭🇺 匈牙利 (Hungary) 02 - xiaohe
   server: 87.229.35.16
   port: 52014
@@ -39,6 +42,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇭🇺 匈牙利 (Hungary) 04 - xiaohe
+  server: 87.229.35.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -47,6 +61,7 @@ proxy-groups:
   - 🇭🇺 匈牙利 (Hungary) 01 - xiaohe
   - 🇭🇺 匈牙利 (Hungary) 02 - xiaohe
   - 🇭🇺 匈牙利 (Hungary) 03 - xiaohe
+  - 🇭🇺 匈牙利 (Hungary) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -55,5 +70,6 @@ proxy-groups:
   - 🇭🇺 匈牙利 (Hungary) 01 - xiaohe
   - 🇭🇺 匈牙利 (Hungary) 02 - xiaohe
   - 🇭🇺 匈牙利 (Hungary) 03 - xiaohe
+  - 🇭🇺 匈牙利 (Hungary) 04 - xiaohe
 rules:
 - MATCH,PROXIES
