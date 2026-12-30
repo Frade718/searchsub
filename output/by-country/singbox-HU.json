@@ -6,25 +6,6 @@
     {
       "type": "vless",
       "tag": "🇭🇺 匈牙利 (Hungary) 01 - xiaohe",
-      "server": "172.67.69.152",
-      "server_port": 443,
-      "uuid": "506e4a91-1d05-5683-b84c-2113f673cb19",
-      "tls": {
-        "enabled": true,
-        "server_name": "vltj.qzz.io",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/id-pusatfp=chrome",
-        "headers": {
-          "Host": "vltj.qzz.io"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇭🇺 匈牙利 (Hungary) 02 - xiaohe",
       "server": "87.229.35.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -45,7 +26,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇭🇺 匈牙利 (Hungary) 03 - xiaohe",
+      "tag": "🇭🇺 匈牙利 (Hungary) 02 - xiaohe",
       "server": "212.11.29.35",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -58,7 +39,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇭🇺 匈牙利 (Hungary) 04 - xiaohe",
+      "tag": "🇭🇺 匈牙利 (Hungary) 03 - xiaohe",
       "server": "87.229.35.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -76,8 +57,7 @@
         "auto",
         "🇭🇺 匈牙利 (Hungary) 01 - xiaohe",
         "🇭🇺 匈牙利 (Hungary) 02 - xiaohe",
-        "🇭🇺 匈牙利 (Hungary) 03 - xiaohe",
-        "🇭🇺 匈牙利 (Hungary) 04 - xiaohe"
+        "🇭🇺 匈牙利 (Hungary) 03 - xiaohe"
       ]
     },
     {
@@ -86,8 +66,7 @@
       "outbounds": [
         "🇭🇺 匈牙利 (Hungary) 01 - xiaohe",
         "🇭🇺 匈牙利 (Hungary) 02 - xiaohe",
-        "🇭🇺 匈牙利 (Hungary) 03 - xiaohe",
-        "🇭🇺 匈牙利 (Hungary) 04 - xiaohe"
+        "🇭🇺 匈牙利 (Hungary) 03 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
